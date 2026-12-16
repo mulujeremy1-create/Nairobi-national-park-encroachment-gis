@@ -1,8 +1,7 @@
 Nairobi National Park: Wildlife Dispersal Zone & Infrastructure Encroachment Analysis
-![Nairobi National Park Wildlife Dispersal Map](./NNP_Dispersal_Encroachment_Analysis.png)
 
+Interactive Web Map<img width="3508" height="2480" alt="NNP_Dispersal_Enroachment_Analysis" src="https://github.com/user-attachments/assets/452c1744-02d6-4f1d-a1eb-ecf7d3f75d3b" />
 
-Interactive Web Map
 
 🔗 Explore the Live ArcGIS Online Web Map
 
