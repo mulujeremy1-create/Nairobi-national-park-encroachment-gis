@@ -1,4 +1,5 @@
 Nairobi National Park: Wildlife Dispersal Zone & Infrastructure Encroachment Analysis
+![Nairobi National Park Wildlife Dispersal Map](./NNP_Dispersal_Encroachment_Analysis.png)
 
 
 Interactive Web Map
